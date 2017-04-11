@@ -39,7 +39,7 @@ As is often the case, you may have found yourself in a restricted non-tty shell 
 
 # 4. File downloads:
 
-At some point during your post-exploitation, you’re probably going to want to download a file like a privilege escalation exploit onto the server. Some default programs installed on AIX that can aid you with file downloads are listed below.
+At some point during your post-exploitation, you’re probably going to want to download a file like a privilege escalation exploit onto the server. Some default programs installed on AIX that can aid you with file downloads are listed below (you're not likely to find wget, curl or nc installed, but you should still check if they are).
 
 | Software/Package        | Command         | 
 | ------------- |:-------------:|
@@ -55,4 +55,6 @@ Offensive Security’s Exploit Database has a number of privilege escalation exp
 
 # 6. Cracking AIX passwords:
 
-AIX’s user password hashes are stored in the ‘/etc/security/passwd’ file. These hashes aren’t stored in a format similar to other Unix systems. Hashcat does have support for various hashing mechanisms used by AIX systems, you can find some example hashes [here](https://hashcat.net/wiki/doku.php?id=example_hashes) (search for AIX).
+AIX’s user password hashes are stored in the ‘/etc/security/passwd’ file. 
+
+These hashes aren’t stored in a format similar to other Unix systems. Hashcat does have support for various hashing mechanisms used by AIX systems, you can find some example hashes [here](https://hashcat.net/wiki/doku.php?id=example_hashes) (search for AIX).
