@@ -16,7 +16,7 @@
 * http://visual.ly/ibm-aix-command-cheat-sheet
 
 
-# 3. Linux Post Exploitation:
+# 3. Breaking AIX:
 
 * https://www.sans.org/reading-room/whitepapers/testing/aix-penetration-testers-35672
 * https://rhinosecuritylabs.com/2016/11/03/unix-nostalgia-hunting-zeroday-vulnerabilities-ibm-aix/
