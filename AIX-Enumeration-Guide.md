@@ -31,9 +31,9 @@ If you manage to get access to an account with user management privileges, this 
 | Unix Command        | AIX Command           | Comments  |
 | ------------- |:-------------:| -----:|
 | useradd      | **mkuser** | Create a user.|
-| usermod      | **mkuser** | Create a user.|
-| userdel      | **mkuser** | Create a user.|
-| usermod -s      | **mkuser** | Create a user.|
+| usermod      | **chuser** | Modify a user.|
+| userdel      | **rmuser** | Delete a user.|
+| usermod -s      | **chsh OR passwd -s** | Change a user’s shell.|
 | passwd -l      | **chuser login=false** | Lock a user’s account.|
 
 # 3. Drives & Shares:
